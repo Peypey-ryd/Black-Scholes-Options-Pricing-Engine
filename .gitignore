@@ -1,0 +1,6 @@
+# Generated behavioral reports
+behavior-report*.json
+*.log
+
+# C++ / CMake
+cpp/build/
